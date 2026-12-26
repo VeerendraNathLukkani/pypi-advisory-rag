@@ -1,0 +1,53 @@
+{"kind": "open", "question": "sending a small sound clip in a chat request that unpacks to hours and eats all the RAM", "expected": "CVE-2026-57173"}
+{"kind": "open", "question": "nested entity trick in a sitemap makes the crawler run out of memory", "expected": "GHSA-p5wc-9w9r-m232"}
+{"kind": "open", "question": "a presigned storage request can be swapped for a full cloud login token", "expected": "CVE-2025-65073"}
+{"kind": "open", "question": "a broken PDF keeps one CPU core at full load for ages", "expected": "CVE-2023-36810"}
+{"kind": "open", "question": "staff without the add permission can still create related rows from the admin edit page", "expected": "CVE-2026-4277"}
+{"kind": "open", "question": "the ?next link after login can send people to another website", "expected": "CVE-2021-32618"}
+{"kind": "open", "question": "tenants can see and delete shared network resources that belong to someone else", "expected": "CVE-2020-9543"}
+{"kind": "open", "question": "chat bot command lets ordinary people make themselves operator and take over the room", "expected": "CVE-2020-15251"}
+{"kind": "open", "question": "attaching somebody else's document to my own folder lets me read it", "expected": "CVE-2026-45402"}
+{"kind": "open", "question": "old API server is shipped without any login and anyone can start agent workflows", "expected": "CVE-2026-44338"}
+{"kind": "open", "question": "a signed cookie made for one purpose is accepted for a different one", "expected": "CVE-2026-6873"}
+{"kind": "open", "question": "websocket subscriptions work without finishing the login handshake if you use the older protocol", "expected": "CVE-2026-35523"}
+{"kind": "open", "question": "elliptic curve keys are loaded without checking the point is in the right group", "expected": "CVE-2026-26007"}
+{"kind": "open", "question": "anybody can push fake events to everyone connected to the event stream", "expected": "CVE-2026-57128"}
+{"kind": "open", "question": "a weird submodule name can reveal environment variables", "expected": "CVE-2026-110855"}
+{"kind": "open", "question": "recorded HTTP test fixtures can execute code when they are read back", "expected": "GHSA-rpj2-4hq8-938g"}
+{"kind": "open", "question": "prompt that talks a model into writing code which escapes the restricted eval", "expected": "CVE-2024-3098"}
+{"kind": "open", "question": "people can list group members they have no rights to view", "expected": "CVE-2024-36112"}
+{"kind": "open", "question": "I can submit a rating as if another person had written it", "expected": "CVE-2026-45396"}
+{"kind": "open", "question": "malformed object identifier makes the ASN.1 parser use up memory", "expected": "CVE-2026-23490"}
+{"kind": "open", "question": "printer control panel pages open without signing in when it sits behind a proxy", "expected": "CVE-2025-32788"}
+{"kind": "open", "question": "the read-only rules of a cloud command tool for agents are skipped if it fails while starting", "expected": "CVE-2026-16584"}
+{"kind": "open", "question": "config library runs Python commands found in its YAML files", "expected": "CVE-2019-7537"}
+{"kind": "open", "question": "turning on two-factor makes the password check pointless", "expected": "CVE-2026-40177"}
+{"kind": "open", "question": "two remote schemas with the same file name overwrite each other on disk", "expected": "CVE-2024-53848"}
+{"kind": "open", "question": "mentioning a file in an agent prompt lets it read anything on the machine", "expected": "CVE-2026-57129"}
+{"kind": "open", "question": "opening somebody's markdown slides in the terminal runs shell commands", "expected": "CVE-2020-15271"}
+{"kind": "open", "question": "picking a language file from outside the locale folder and running code from it", "expected": "CVE-2021-42771"}
+{"kind": "open", "question": "huge language preference headers fill up server memory", "expected": "CVE-2023-23969"}
+{"kind": "open", "question": "API clients can download an export file if they know its long random ID", "expected": "CVE-2026-9712"}
+{"kind": "open", "question": "packaging tool hangs on a crafted HTML index page", "expected": "CVE-2022-40897"}
+{"kind": "open", "question": "script runs in the browser from the forgot password page of a chat server", "expected": "CVE-2021-21332"}
+{"kind": "open", "question": "a nasty pattern in the structured output setting freezes the inference server", "expected": "CVE-2026-55574"}
+{"kind": "open", "question": "security scanner tricked into fetching internal addresses by the realm in a WWW-Authenticate header", "expected": "CVE-2026-12566"}
+{"kind": "open", "question": "serving a static file with very long lines reads it all into memory", "expected": "CVE-2015-0221"}
+{"kind": "open", "question": "experiment tracking server that ships with a default admin password", "expected": "CVE-2026-2635"}
+{"kind": "open", "question": "template filter that adds commas to numbers is slow on very long strings", "expected": "CVE-2024-24680"}
+{"kind": "open", "question": "LTI login that doesn't check the JWT signature", "expected": "CVE-2023-25574"}
+{"kind": "open", "question": "cloud compute users can create a huge number of iptables rules", "expected": "CVE-2012-2101"}
+{"kind": "open", "question": "chatting with a dataframe through prompts lets someone run code on the server", "expected": "CVE-2024-12366"}
+{"kind": "open", "question": "loading a training checkpoint runs code through its hyperparameters", "expected": "CVE-2026-58659"}
+{"kind": "open", "question": "SQL injection through limit and offset values in an ORM", "expected": "CVE-2012-0805"}
+{"kind": "open", "question": "path traversal when uploading a document into the input folder of a RAG server", "expected": "CVE-2025-6773"}
+{"kind": "none", "question": "What should I cook for dinner tonight?"}
+{"kind": "none", "question": "best laptop for programming"}
+{"kind": "none", "question": "How do I sort a list in Python?"}
+{"kind": "none", "question": "my wifi router keeps dropping the connection"}
+{"kind": "none", "question": "Who won the football world cup?"}
+{"kind": "none", "question": "heap overflow in the Adobe Flash player"}
+{"kind": "none", "question": "Juniper firewall backdoor account"}
+{"kind": "none", "question": "SAP NetWeaver missing authorization check"}
+{"kind": "none", "question": "How tall is Mount Everest?"}
+{"kind": "none", "question": "WordPress plugin with stored XSS in the contact form"}

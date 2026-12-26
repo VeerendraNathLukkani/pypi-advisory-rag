@@ -1,0 +1,100 @@
+{"kind": "version", "question": "Is Django 4.2.1 affected by anything?", "package": "django", "version": "4.2.1"}
+{"kind": "version", "question": "django==3.2.18", "package": "django", "version": "3.2.18"}
+{"kind": "version", "question": "We are still on Django 2.2.28, what do we need to worry about?", "package": "django", "version": "2.2.28"}
+{"kind": "version", "question": "Is Flask 2.2.2 safe to use?", "package": "flask", "version": "2.2.2"}
+{"kind": "version", "question": "Is flask 3.1.3 safe?", "package": "flask", "version": "3.1.3"}
+{"kind": "version", "question": "requests 2.31.0 vulnerabilities", "package": "requests", "version": "2.31.0"}
+{"kind": "version", "question": "Does requests 2.19.1 have known security problems?", "package": "requests", "version": "2.19.1"}
+{"kind": "version", "question": "urllib3 version 1.26.4", "package": "urllib3", "version": "1.26.4"}
+{"kind": "version", "question": "Is urllib3 2.0.6 affected by any CVE?", "package": "urllib3", "version": "2.0.6"}
+{"kind": "version", "question": "any advisories for Jinja2 3.1.2", "package": "jinja2", "version": "3.1.2"}
+{"kind": "version", "question": "pillow 9.5.0 security issues", "package": "pillow", "version": "9.5.0"}
+{"kind": "version", "question": "Can I keep using Pillow 10.3.0?", "package": "pillow", "version": "10.3.0"}
+{"kind": "version", "question": "is cryptography 41.0.3 vulnerable", "package": "cryptography", "version": "41.0.3"}
+{"kind": "version", "question": "aiohttp==3.9.1 known vulnerabilities", "package": "aiohttp", "version": "3.9.1"}
+{"kind": "version", "question": "What affects tornado 6.4.1?", "package": "tornado", "version": "6.4.1"}
+{"kind": "version", "question": "is starlette 0.36.3 ok", "package": "starlette", "version": "0.36.3"}
+{"kind": "version", "question": "lxml 4.6.2 problems", "package": "lxml", "version": "4.6.2"}
+{"kind": "version", "question": "Is PyYAML 5.3 vulnerable?", "package": "pyyaml", "version": "5.3"}
+{"kind": "version", "question": "Is PyYAML 6.0.1 vulnerable?", "package": "pyyaml", "version": "6.0.1"}
+{"kind": "version", "question": "werkzeug 2.2.2", "package": "werkzeug", "version": "2.2.2"}
+{"kind": "version", "question": "paramiko 2.4.0 security bugs", "package": "paramiko", "version": "2.4.0"}
+{"kind": "version", "question": "gunicorn 20.1.0 cves", "package": "gunicorn", "version": "20.1.0"}
+{"kind": "version", "question": "we installed gunicorn 23.0.0, is it affected?", "package": "gunicorn", "version": "23.0.0"}
+{"kind": "version", "question": "mlflow 2.9.2 vulnerabilities", "package": "mlflow", "version": "2.9.2"}
+{"kind": "version", "question": "is langchain 0.0.300 safe", "package": "langchain", "version": "0.0.300"}
+{"kind": "version", "question": "Is transformers 4.36.0 affected by any known issue?", "package": "transformers", "version": "4.36.0"}
+{"kind": "version", "question": "sqlalchemy 1.2.17", "package": "sqlalchemy", "version": "1.2.17"}
+{"kind": "version", "question": "is numpy 1.21.0 vulnerable to anything", "package": "numpy", "version": "1.21.0"}
+{"kind": "version", "question": "scrapy 2.11.0 security problems", "package": "scrapy", "version": "2.11.0"}
+{"kind": "version", "question": "jupyterlab 4.0.10 advisories", "package": "jupyterlab", "version": "4.0.10"}
+{"kind": "id", "question": "CVE-2021-33203", "expected": "CVE-2021-33203"}
+{"kind": "id", "question": "what is CVE-2023-30861 about?", "expected": "CVE-2023-30861"}
+{"kind": "id", "question": "Tell me about GHSA-68w8-qjq3-2gfm", "expected": "CVE-2021-33203"}
+{"kind": "id", "question": "explain cve-2020-7694", "expected": "CVE-2020-7694"}
+{"kind": "id", "question": "PYSEC-2021-98", "expected": "CVE-2021-33203"}
+{"kind": "id", "question": "Which package has CVE-2024-24680?", "expected": "CVE-2024-24680"}
+{"kind": "id", "question": "CVE-2012-0805 details", "expected": "CVE-2012-0805"}
+{"kind": "id", "question": "is CVE-2022-29217 fixed?", "expected": "CVE-2022-29217"}
+{"kind": "id", "question": "GHSA-85q9-7467-r53q", "expected": "GHSA-85q9-7467-r53q"}
+{"kind": "id", "question": "What does CVE-2025-48995 let an attacker do?", "expected": "CVE-2025-48995"}
+{"kind": "open", "question": "Can someone who isn't logged in open the built-in terminal of a data pipeline tool even though user login is switched on?", "expected": "CVE-2023-31143"}
+{"kind": "open", "question": "a middleware takes the Jira and Confluence addresses from request headers and connects to them without checking", "expected": "CVE-2026-77267"}
+{"kind": "open", "question": "Can another local user connect to a running Spark job and act as the person who started it?", "expected": "CVE-2018-11760"}
+{"kind": "open", "question": "config endpoint that gives any API user the backend server addresses and the database username", "expected": "CVE-2023-46125"}
+{"kind": "open", "question": "prompt text turning into executable code in a xonsh activate script", "expected": "CVE-2026-113718"}
+{"kind": "open", "question": "SSH pre-flight script copied to a predictable location on the target host", "expected": "CVE-2023-34049"}
+{"kind": "open", "question": "tiny model file that claims an enormous array shape and uses up all memory when it is loaded", "expected": "CVE-2026-0897"}
+{"kind": "open", "question": "3D modelling assistant server that writes downloaded assets outside the intended folder", "expected": "CVE-2026-66004"}
+{"kind": "open", "question": "running arbitrary code through a math expression evaluator used by an LLM framework", "expected": "CVE-2023-39631"}
+{"kind": "open", "question": "two prompt embedding parts in one chat request get around the sparse tensor check", "expected": "CVE-2026-73557"}
+{"kind": "open", "question": "null pointer crash when parsing shader nodes in an MTLX file", "expected": "CVE-2025-53010"}
+{"kind": "open", "question": "cross-site request forgery against the REST API of an interactive Python shell", "expected": "CVE-2015-5607"}
+{"kind": "open", "question": "escape codes in a requested URL end up in the server's access log", "expected": "CVE-2020-7694"}
+{"kind": "open", "question": "LLM serving engine unpickles messages from a socket that listens on every network interface", "expected": "CVE-2026-7301"}
+{"kind": "open", "question": "feature store that runs serialized user functions from its registry without checking them", "expected": "CVE-2026-18948"}
+{"kind": "open", "question": "script injection through the notes field's markdown editor in an inventory system", "expected": "GHSA-85q9-7467-r53q"}
+{"kind": "open", "question": "low-privilege dashboard users can test network connections and so reach internal hosts", "expected": "CVE-2023-36388"}
+{"kind": "open", "question": "guessing an HMAC by timing the verification of an XML signature", "expected": "CVE-2025-48995"}
+{"kind": "open", "question": "model weights file that points to another file on disk and leaks its contents", "expected": "CVE-2026-1669"}
+{"kind": "open", "question": "rogue homeserver stops everyone from sending messages in a shared chat room", "expected": "CVE-2022-39374"}
+{"kind": "open", "question": "graphviz dot program picked up from a writable directory on the PATH", "expected": "CVE-2026-128134"}
+{"kind": "open", "question": "web route that can kill any process on Windows", "expected": "CVE-2026-114497"}
+{"kind": "open", "question": "regex for checking email addresses that hangs on crafted input", "expected": "CVE-2021-32838"}
+{"kind": "open", "question": "users stay logged in after an admin has reset their password", "expected": "CVE-2023-40273"}
+{"kind": "open", "question": "dataframe viewer where the custom filter box runs code on the server", "expected": "CVE-2024-45595"}
+{"kind": "open", "question": "AES in CBC mode with the same initialization vector every time", "expected": "CVE-2023-48056"}
+{"kind": "open", "question": "converting a notebook to HTML embeds private files from the server as images", "expected": "CVE-2026-145830"}
+{"kind": "open", "question": "email attachment names that write files outside the output folder", "expected": "CVE-2026-29780"}
+{"kind": "open", "question": "binary public key accepted as the shared secret when verifying tokens", "expected": "CVE-2026-102271"}
+{"kind": "open", "question": "symlink attack on temporary files while running OCR", "expected": "CVE-2010-4338"}
+{"kind": "open", "question": "a spoofed X-Forwarded-Proto header makes session cookies lose the secure flag for everyone", "expected": "CVE-2026-40594"}
+{"kind": "open", "question": "audio upload component that lets an attacker empty any file on the server", "expected": "CVE-2024-10648"}
+{"kind": "open", "question": "recovering the encryption key of a cluster's RPC connections from captured traffic", "expected": "CVE-2021-38296"}
+{"kind": "open", "question": "getting a user's EC2 secret key when you only know the access key", "expected": "CVE-2011-4076"}
+{"kind": "open", "question": "web crawler's SSRF filter bypassed by hiding an internal address inside IPv6", "expected": "CVE-2026-53754"}
+{"kind": "open", "question": "bot accepts webhooks without a signature when the secret was never configured", "expected": "CVE-2026-56837"}
+{"kind": "open", "question": "filling the disk by creating and deleting images in an OpenStack registry", "expected": "CVE-2015-1881"}
+{"kind": "open", "question": "vCenter and ESXi logins that don't check the TLS certificate", "expected": "CVE-2020-28972"}
+{"kind": "open", "question": "secrets shown in the web UI because long template values are cut before they are masked", "expected": "CVE-2025-68438"}
+{"kind": "open", "question": "signed 32-bit overflow in the DWA decoder", "expected": "CVE-2026-34589"}
+{"kind": "open", "question": "package given up because a link shortening service cut its free quota", "expected": "GHSA-ggrh-grj3-vfvw"}
+{"kind": "open", "question": "playbook facts overwritten when they are used as a subkey of themselves, leading to code injection", "expected": "CVE-2020-10684"}
+{"kind": "open", "question": "division by zero in Conv2DBackpropFilter", "expected": "CVE-2021-29524"}
+{"kind": "open", "question": "LRNGrad crash when the output image tensor isn't 4-D", "expected": "CVE-2022-35985"}
+{"kind": "none", "question": "What is the capital of France?"}
+{"kind": "none", "question": "How do I bake sourdough bread?"}
+{"kind": "none", "question": "how do I center a div in CSS"}
+{"kind": "none", "question": "Which GPU should I buy for training?"}
+{"kind": "none", "question": "Are there known problems with the brakes on my car?"}
+{"kind": "none", "question": "there is a leak under my kitchen sink"}
+{"kind": "none", "question": "How do I reset my email password?"}
+{"kind": "none", "question": "Explain the difference between threads and processes"}
+{"kind": "none", "question": "deserialization over the T3 protocol in Oracle WebLogic"}
+{"kind": "none", "question": "Windows print spooler lets local users become SYSTEM"}
+{"kind": "none", "question": "BGP route hijacking on Cisco routers"}
+{"kind": "none", "question": "is leftpad-utils 1.2.0 safe?"}
+{"kind": "none", "question": "any CVEs in my-internal-lib==3.1?"}
+{"kind": "none", "question": "CVE-2031-99999"}
+{"kind": "none", "question": "GHSA-aaaa-bbbb-cccc"}
+{"kind": "none", "question": "iPhone lock screen bypass with Siri"}
