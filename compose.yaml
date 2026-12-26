@@ -1,0 +1,37 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: advisories
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["advisories:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "advisories"]
+      interval: 2s
+      retries: 30
+
+  api:
+    build: .
+    image: pypi-advisory-rag
+    environment: &settings
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/advisories
+      LLM_URL: ${LLM_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-none}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  # Loads the advisories, then fetches what changed once a day.
+  refresh:
+    image: pypi-advisory-rag
+    command: sh -c "while python -m advisory_rag.ingest; do sleep 86400; done"
+    environment: *settings
+    restart: on-failure
+    depends_on:
+      api: {condition: service_started}
+
+volumes:
+  advisories:

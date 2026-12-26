@@ -1,0 +1,39 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: advisories
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 2s --health-retries 30
+    env:
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.models
+    steps:
+      - uses: actions/checkout@v5
+      - run: pipx install uv==0.11.32
+      - uses: actions/cache@v4
+        with:
+          path: .models
+          key: models-${{ hashFiles('advisory_rag/models.py') }}
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest
+      - name: Quality scores
+        run: |
+          uv run python evals/run.py --ranges
+          uv run python evals/run.py
