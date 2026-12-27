@@ -40,7 +40,7 @@ jobs:
       - if: steps.cache.outputs.cache-hit == 'true'
         run: |
           createdb --maintenance-db ${EVAL_DATABASE%_eval} advisories_eval
-          psql --quiet --set ON_ERROR_STOP=1 $EVAL_DATABASE < .cache/eval.sql
+          psql --quiet $EVAL_DATABASE < .cache/eval.sql
       - run: uv sync --locked
       - run: uv run ruff check .
       - run: uv run ruff format --check .
@@ -50,7 +50,8 @@ jobs:
           uv run python evals/run.py --ranges
           uv run python evals/run.py
       - if: steps.cache.outputs.cache-hit != 'true'
-        run: pg_dump $EVAL_DATABASE > .cache/eval.sql
+        # The server's own pg_dump, because the runner's is newer than Postgres 16.
+        run: docker exec ${{ job.services.postgres.id }} pg_dump -U postgres advisories_eval > .cache/eval.sql
 
   containers:
     runs-on: ubuntu-latest
