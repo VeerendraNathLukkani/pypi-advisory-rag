@@ -37,3 +37,18 @@ jobs:
         run: |
           uv run python evals/run.py --ranges
           uv run python evals/run.py
+
+  containers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker compose up --build --detach
+      - name: Wait for the advisories, then ask about one package
+        run: |
+          timeout 300 sh -c 'until curl -sf localhost:8000/health | grep -q "data_as_of\":\"2"; do sleep 5; done'
+          curl -sf localhost:8000/ask -H 'content-type: application/json' \
+            -d '{"question": "Is requests 2.31.0 safe?"}' | tee answer.json
+          grep -q '"status":"affected"' answer.json
+      - if: always()
+        run: docker compose logs --no-log-prefix api refresh
