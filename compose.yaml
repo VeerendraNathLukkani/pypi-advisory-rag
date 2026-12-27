@@ -27,6 +27,7 @@ services:
   # Loads the advisories, then fetches what changed once a day.
   refresh:
     image: pypi-advisory-rag
+    pull_policy: never  # it is built by the api service
     command: sh -c "while python -m advisory_rag.ingest; do sleep 86400; done"
     environment: *settings
     restart: on-failure
