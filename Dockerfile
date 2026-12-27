@@ -9,7 +9,8 @@ RUN uv sync --locked --no-dev
 
 # Download the models now, so containers start quickly and don't need the internet for them.
 RUN python -c "from advisory_rag.models import relevance; relevance('a', ['b'])" \
- && python -c "from advisory_rag.models import embed_question; embed_question('a')"
+ && python -c "from advisory_rag.models import embed_question; embed_question('a')" \
+ && chmod -R a+rX /models
 
 USER nobody
 CMD ["uvicorn", "advisory_rag.api:app", "--host", "0.0.0.0", "--port", "8000"]
