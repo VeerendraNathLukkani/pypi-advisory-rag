@@ -4,16 +4,10 @@
 
 Ask whether a Python package has known security problems, and get an answer with its sources.
 
-```
-> Is Django 4.2.1 vulnerable to SQL injection?
+![Three questions asked in a terminal. "Is flask 2.2.2 safe?" gets two issues with severities, fixed versions and CVE numbers. "Users stay logged in after password reset" finds five related advisories. "Is leftpad 1.2.0 safe?" gets "I don't know".](docs/demo.gif)
 
-django 4.2.1 is affected by 56 known issues, 19 of them high or critical. The closest to your
-question come first.
-
-- Django SQL injection vulnerability (critical, django). Fixed in 4.2.15. [CVE-2024-42005]
-- Django SQL injection in HasKey(lhs, rhs) on Oracle (high, django). Fixed in 4.2.17. [CVE-2024-53908]
-  ...
-```
+`ask` is a small shell function that sends the question to the API and prints the answer. The waiting
+time is cut.
 
 Search finds the advisories, Python code decides which ones apply, and a language model may only
 put them in plainer words. Models are bad at questions like "does 4.2.10 come before 4.2.9?", and
