@@ -1,5 +1,7 @@
 # pypi-advisory-rag
 
+[![CI](https://github.com/VeerendraNathLukkani/pypi-advisory-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/VeerendraNathLukkani/pypi-advisory-rag/actions/workflows/ci.yml)
+
 Ask whether a Python package has known security problems, and get an answer with its sources.
 
 ```
